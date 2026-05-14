@@ -1,0 +1,16 @@
+CompileFlags:
+  Add: [
+    "-I/usr/include/qt6",
+    "-I/usr/include/qt6/QtDBus",
+    "-I/usr/include/qt6/QtGui",
+    "-I/usr/include/qt6/QtCore",
+    "-I/usr/include/qt6/QtWidgets",
+    "-DQT_CORE_LIB",
+    "-fPIC"
+  ]
+  Remove: [
+    "-mno-direct-extern-access"
+  ]
+#Diagnostics:
+#  UnusedIncludes: Strict
+#  MissingIncludes: Strict
